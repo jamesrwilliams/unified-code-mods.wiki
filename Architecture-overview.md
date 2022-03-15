@@ -30,3 +30,4 @@ flowchart TD
 |-------------|-------------|
 | `Processor` | These are the functions that wrap Unified AST and apply, via plugins, apply the changes per file type |
 | `Interceptor` | Each `Processor` has an `Interceptor` for that target file type which handles the modifications |
+| `Modifier` | A Modifier is used in an `Interceptor` to preform actions on a particular entity for that file type. e.g. the Attribute Modifier for the HTML Interceptor | 
