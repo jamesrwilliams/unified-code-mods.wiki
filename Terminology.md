@@ -1,3 +1,0 @@
-- `Operator` - These are the modules that look after each file-type this project supports. These accept a string of fileContents, and an array of `Changes`.
-- `Processor` - These are our Unified plugins that make our changes to the files we provide to an `Operator`.
-- `Modifier` - These are parts of our Processors each support a particular target property of a file-type. E.g. the `htmlAttribute` modifier that handles modifying HTML attributes. Modifiers are provided a node and a change action.
